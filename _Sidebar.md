@@ -1,5 +1,5 @@
 # Admin 
-* Set-up
+* [Setup](https://github.com/magda-miu/demo-wiki/wiki/Setup)
 * Jobs
 * Candidates
 * Shortlisting
